@@ -41,6 +41,8 @@ Are an expansion of the KVP sequences idea with no key requirement. Each node in
 
 #### Using Sequence Composites
 
+What are the requirements for our code that we aim to satisfy by using sequence composites?
+
  1. We get source data and send transformed data. 3rd-party system -> memory -> 3rd party system.
  1. We want to get results as soon as possible (as soon as we have enough sorce data to produce them).
  1. We want to minimize the use of memory.
