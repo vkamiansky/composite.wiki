@@ -55,4 +55,4 @@ How do these points relate to sequence composites? Sequence composites only give
  1. Using pure sequences and not stored data structures (such as arrays, dictionaries) through their sequence (`IEnumerable`) interfaces. -> better memory usage
  1. Using single pass-through sequence processing -> better performance.
 
-
+The scenarios of use for sequences and sequence composites that give us benefits while using these data structures are the same.
