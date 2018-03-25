@@ -7,6 +7,6 @@ A raster diagram for `AsPartitioned()`:
 These are to be replaced with vector graphics.
 
 Vector graphics need to be addressed with `?sanitize=true` and raw base. 
-![Alt text](https://raw.github.com/wiki/vkamiansky/composite/diagrams/AsPartitioned3.svg?sanitize=true) 
+![Alt text](https://raw.github.com/wiki/vkamiansky/composite/diagrams/AsPartitioned.svg?sanitize=true) 
 
 
