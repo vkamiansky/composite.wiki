@@ -16,7 +16,7 @@ The function uses deferred execution. The resulting sequence will not be generat
 
 ![AsPaged diagram](https://raw.github.com/wiki/vkamiansky/composite/diagrams/AsPaged.svg?sanitize=true)
 
-### IEnumerable&lt;T[]&gt; EnumerableExtensions.AsBatched&lt;T&gt;(IEnumerable&lt;T&gt; source, int batchSize, Func<T, int> getElementSize)
+### IEnumerable&lt;T[]&gt; EnumerableExtensions.AsBatched&lt;T&gt;(IEnumerable&lt;T&gt; source, int batchSize, Func&lt;T, int&gt; getElementSize)
 #### F#: Seq.chunkByWeight: (chunkWeight: int) -> (weigh: 'T -> int) -> (source: seq&lt;'T&gt;) -> seq&lt;'T[]&gt;
 
 Divides the input sequence into a sequence of batches of either one element or as many elements as possible if their total size does not exceed the given number. The size of each element is obtained through the use of the given function.
@@ -24,3 +24,34 @@ Divides the input sequence into a sequence of batches of either one element or a
 The function uses deferred execution. The resulting sequence will not be generated until it is enumerated as shown in the diagram below.
 
 ![AsBatched diagram](https://raw.github.com/wiki/vkamiansky/composite/diagrams/AsBatched.svg?sanitize=true)
+
+### IEnumerable&lt;TResult&gt; EnumerableExtensions.AccumulateSelectMany&lt;TSource&gt;(IEnumerable&lt;TSource&gt; source, AccumulateTransformRule&lt;'TSource, 'TResult&gt;[] rules)
+#### F#: accumulateCollect (rules: (('TIn -> bool)[] * ('TIn[] -> seq&lt;'TOut&gt;))[]) -> (source: seq&lt;'TIn&gt;) -> seq&lt;'TOut&gt;
+
+Finds elements in the input sequence to accumulate them in arrays, applies the respective transform functions to populated arrays, and concatenates the results. The accumulation and transformation of objects found in the source sequence is performed according to the given rules.
+
+`AccumulateTransformRule`has the following constructor signature:
+```c#
+public AccumulateTransformRule(Func<TSource, bool>[] findPredicates, Func<TSource[], IEnumerable<TResult>> transformFunction)
+```
+
+The `findPredicates` are used to find objects to be put in the accumulator cells with the respective indices.
+
+The `transformFunction` is used to transform the array of accumulated objects into an enumerable result.
+
+The function uses deferred execution. The resulting sequence will not be generated until it is enumerated as shown in the diagram below if we assume the `rules` are defined as in the following listing.
+
+```c#
+var rules = new[] { new AccumulateTransformRule<int, int>(
+                        new Func<int, bool>[] { 
+                            x => x > 2, 
+                            x => x > 3 },
+                        x => new[] { x[0] + x[1] + 1, 2 * x[0] + x[1] / 2 } ),
+                    new AccumulateTransformRule<int, int>(
+                        new Func<int, bool>[] { 
+                            x => x > 1, 
+                            x => x > 2 },
+                        x => new[] { 2 * x[0] + x[1], 3 * x[0] + x[1] } )
+                   };
+```
+![AccumulateSelectMany diagram](https://raw.github.com/wiki/vkamiansky/composite/diagrams/AccumulateSelectMany.svg?sanitize=true)
