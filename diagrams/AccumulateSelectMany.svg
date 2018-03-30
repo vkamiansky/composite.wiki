@@ -1,0 +1,1592 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="455"
+   height="280"
+   preserveAspectRatio="xMidYMid meet"
+   version="1.1"
+   id="svg4157"
+   sodipodi:docname="AccumulateSelectMany.svg"
+   inkscape:version="0.92.3 (2405546, 2018-03-11)">
+  <metadata
+     id="metadata4161">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title>AccumulateSelectMany</dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="3240"
+     inkscape:window-height="2035"
+     id="namedview4159"
+     showgrid="true"
+     inkscape:zoom="3.8183766"
+     inkscape:cx="244.3832"
+     inkscape:cy="119.31842"
+     inkscape:window-x="-13"
+     inkscape:window-y="-13"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg4157"
+     showguides="true">
+    <inkscape:grid
+       type="xygrid"
+       id="grid4456" />
+  </sodipodi:namedview>
+  <title
+     id="title3938">AccumulateSelectMany</title>
+  <defs
+     id="defs4004">
+    <path
+       id="aPD2IbO6d"
+       d="M 54.93,21.37 H 9.04"
+       inkscape:connector-curvature="0" />
+    <path
+       id="i1w3XGxBBu"
+       d="m 81.9,21.37 c 0,7.76 -6.04,14.07 -13.49,14.07 -7.44,0 -13.48,-6.31 -13.48,-14.07 0,-7.77 6.04,-14.07 13.48,-14.07 7.45,0 13.49,6.3 13.49,14.07 z"
+       inkscape:connector-curvature="0" />
+    <text
+       xml:space="preserve"
+       transform="translate(-54.067947,-97.750827)"
+       font-style="normal"
+       font-weight="normal"
+       font-size="20"
+       y="106.62"
+       x="117.51"
+       id="a3uMGrm0Q"
+       style="font-style:normal;font-weight:normal;font-size:20px;font-family:Helvetica">    <tspan
+   id="svg_1"
+   dy="0em"
+   x="117.51"
+   style="text-anchor:start">1</tspan>  </text>
+    <style
+       id="style3944">@font-face {
+    font-family: -apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Helvetica,Arial,sans-serif,&quot;Apple Color Emoji&quot;,&quot;Segoe UI Emoji&quot;,&quot;Segoe UI Symbol&quot;;
+    font-weight: normal;
+    }</style>
+    <path
+       id="a3513Yj52"
+       d="M 127.79,21.37 H 81.9"
+       inkscape:connector-curvature="0" />
+    <path
+       id="g311Lhspx"
+       d="m 154.75,21.37 c 0,7.76 -6.04,14.07 -13.48,14.07 -7.44,0 -13.48,-6.31 -13.48,-14.07 0,-7.77 6.04,-14.07 13.48,-14.07 7.44,0 13.48,6.3 13.48,14.07 z"
+       inkscape:connector-curvature="0" />
+    <text
+       xml:space="preserve"
+       transform="translate(18.787981,-97.750827)"
+       font-style="normal"
+       font-weight="normal"
+       font-size="20"
+       y="106.62"
+       x="117.51"
+       id="ioB3uNfRT"
+       style="font-style:normal;font-weight:normal;font-size:20px;font-family:Helvetica">    <tspan
+   id="svg_2"
+   dy="0em"
+   x="117.51"
+   style="text-anchor:start">2</tspan>  </text>
+    <path
+       id="bEihznmyO"
+       d="m 268.57,21.37 c 0,7.76 -6.04,14.07 -13.49,14.07 -7.44,0 -13.48,-6.31 -13.48,-14.07 0,-7.77 6.04,-14.07 13.48,-14.07 7.45,0 13.49,6.3 13.49,14.07 z"
+       inkscape:connector-curvature="0" />
+    <text
+       xml:space="preserve"
+       transform="translate(132.60241,-97.750827)"
+       font-style="normal"
+       font-weight="normal"
+       font-size="20"
+       y="106.62"
+       x="117.51"
+       id="c1Nh0hDZo"
+       style="font-style:normal;font-weight:normal;font-size:20px;font-family:Helvetica">    <tspan
+   id="svg_3"
+   dy="0em"
+   x="117.51"
+   style="text-anchor:start">3</tspan>  </text>
+    <path
+       id="gdZO2F0kM"
+       d=""
+       inkscape:connector-curvature="0" />
+    <path
+       id="cxjtakhoL"
+       d="M 241.6,21.37 H 154.75"
+       inkscape:connector-curvature="0" />
+    <path
+       id="k1ucR39Gk2"
+       d="M 314.46,21.37 H 268.57"
+       inkscape:connector-curvature="0" />
+    <path
+       id="gJ24rWZwO"
+       d="m 341.42,21.37 c 0,7.76 -6.04,14.07 -13.48,14.07 -7.44,0 -13.48,-6.31 -13.48,-14.07 0,-7.77 6.04,-14.07 13.48,-14.07 7.44,0 13.48,6.3 13.48,14.07 z"
+       inkscape:connector-curvature="0" />
+    <text
+       xml:space="preserve"
+       transform="translate(205.45834,-97.750827)"
+       font-style="normal"
+       font-weight="normal"
+       font-size="20"
+       y="106.62"
+       x="117.51"
+       id="kcQ7LjrLL"
+       style="font-style:normal;font-weight:normal;font-size:20px;font-family:Helvetica">    <tspan
+   id="svg_4"
+   dy="0em"
+   x="117.51"
+   style="text-anchor:start">4</tspan>  </text>
+    <path
+       id="e4mPgnvRFr"
+       d="m 381.15,21.37 h -39"
+       inkscape:connector-curvature="0" />
+    <path
+       id="a37ICVDYh6"
+       d="m 384.32,22.95 -3.17,1.59 V 21.37 18.2 l 3.17,1.59 3.16,1.58 z"
+       inkscape:connector-curvature="0" />
+    <text
+       xml:space="preserve"
+       transform="translate(-65.166755,-58.611872)"
+       font-style="normal"
+       font-weight="normal"
+       font-size="17"
+       y="122.25"
+       x="203.72"
+       id="cZLVpDCV"
+       style="font-style:normal;font-weight:normal;font-size:17px;font-family:Helvetica">    <tspan
+   id="svg_5"
+   dy="0em"
+   x="203.72"
+   style="text-anchor:start">.AsPartitioned(3)</tspan>  </text>
+    <path
+       id="nNDAT90qL"
+       d="m 154.75,125.37 c 0,7.76 -6.04,14.07 -13.48,14.07 -7.44,0 -13.48,-6.31 -13.48,-14.07 0,-7.77 6.04,-14.07 13.48,-14.07 7.44,0 13.48,6.3 13.48,14.07 z"
+       inkscape:connector-curvature="0" />
+    <text
+       xml:space="preserve"
+       transform="translate(18.787981,6.2491734)"
+       font-style="normal"
+       font-weight="normal"
+       font-size="20"
+       y="106.62"
+       x="117.51"
+       id="iRorRHt9G"
+       style="font-style:normal;font-weight:normal;font-size:20px;font-family:Helvetica">    <tspan
+   id="svg_6"
+   dy="0em"
+   x="117.51"
+   style="text-anchor:start">2</tspan>  </text>
+    <path
+       id="c7hjEDeUxw"
+       d=""
+       inkscape:connector-curvature="0" />
+    <path
+       id="b3KTZE0MZ"
+       d="m 341.42,125.37 c 0,7.76 -6.04,14.07 -13.48,14.07 -7.44,0 -13.48,-6.31 -13.48,-14.07 0,-7.77 6.04,-14.07 13.48,-14.07 7.44,0 13.48,6.3 13.48,14.07 z"
+       inkscape:connector-curvature="0" />
+    <text
+       xml:space="preserve"
+       transform="translate(205.45834,6.2491734)"
+       font-style="normal"
+       font-weight="normal"
+       font-size="20"
+       y="106.62"
+       x="117.51"
+       id="cCZ2MWwpM"
+       style="font-style:normal;font-weight:normal;font-size:20px;font-family:Helvetica">    <tspan
+   id="svg_7"
+   dy="0em"
+   x="117.51"
+   style="text-anchor:start">4</tspan>  </text>
+    <path
+       id="cIxtsLWXQ"
+       d="m 381.15,125.37 h -39"
+       inkscape:connector-curvature="0" />
+    <path
+       id="c3PQoSRKk"
+       d="m 384.32,126.95 -3.17,1.59 v -3.17 -3.17 l 3.17,1.59 3.16,1.58 z"
+       inkscape:connector-curvature="0" />
+    <path
+       id="b4CclJlUyt"
+       d="M 314.46,125.37 H 154.75"
+       inkscape:connector-curvature="0" />
+    <path
+       id="aeot55oR"
+       d="m 106.37,125.19 c 0,1.75 -1.42,3.17 -3.17,3.17 -1.74,0 -3.16,-1.42 -3.16,-3.17 0,-1.75 1.42,-3.17 3.16,-3.17 1.75,0 3.17,1.42 3.17,3.17 z"
+       inkscape:connector-curvature="0" />
+    <path
+       id="h3wr717M6"
+       d="m 103.2,141.36 v -13"
+       inkscape:connector-curvature="0" />
+    <text
+       xml:space="preserve"
+       transform="translate(19.054135,-27.892083)"
+       font-style="normal"
+       font-weight="normal"
+       font-size="12"
+       y="169.25"
+       x="55.650002"
+       id="c4PGUCClbh"
+       style="font-style:normal;font-weight:normal;font-size:12px;font-family:Helvetica">    <tspan
+   id="svg_8"
+   dy="0em"
+   x="55.650002"
+   style="text-anchor:start">MoveNext()</tspan>  </text>
+    <path
+       id="a2AZm7hSM7"
+       d="M 9.04,125.19 H 127.79"
+       inkscape:connector-curvature="0" />
+    <path
+       id="ba2GSHRN7"
+       d="m 293.42,125.19 c 0,1.75 -1.42,3.17 -3.17,3.17 -1.75,0 -3.17,-1.42 -3.17,-3.17 0,-1.75 1.42,-3.17 3.17,-3.17 1.75,0 3.17,1.42 3.17,3.17 z"
+       inkscape:connector-curvature="0" />
+    <path
+       id="ahYkRWUd3"
+       d="m 290.25,141.36 v -13"
+       inkscape:connector-curvature="0" />
+    <text
+       xml:space="preserve"
+       transform="translate(206.0983,-27.892083)"
+       font-style="normal"
+       font-weight="normal"
+       font-size="12"
+       y="169.25"
+       x="55.650002"
+       id="e26PEHltd8"
+       style="font-style:normal;font-weight:normal;font-size:12px;font-family:Helvetica">    <tspan
+   id="svg_9"
+   dy="0em"
+   x="55.650002"
+   style="text-anchor:start">MoveNext()</tspan>  </text>
+    <path
+       id="aZKAGkhAm"
+       d="M 54.93,186.37 H 9.04"
+       inkscape:connector-curvature="0" />
+    <path
+       id="dm1QpQTPw"
+       d="m 81.9,186.37 c 0,7.76 -6.04,14.07 -13.49,14.07 -7.44,0 -13.48,-6.31 -13.48,-14.07 0,-7.77 6.04,-14.07 13.48,-14.07 7.45,0 13.49,6.3 13.49,14.07 z"
+       inkscape:connector-curvature="0" />
+    <text
+       xml:space="preserve"
+       transform="translate(-54.067947,67.249173)"
+       font-style="normal"
+       font-weight="normal"
+       font-size="20"
+       y="106.62"
+       x="117.51"
+       id="a1lSMuXnlg"
+       style="font-style:normal;font-weight:normal;font-size:20px;font-family:Helvetica">    <tspan
+   id="svg_10"
+   dy="0em"
+   x="117.51"
+   style="text-anchor:start">1</tspan>  </text>
+    <path
+       id="by5jg6i1w"
+       d=""
+       inkscape:connector-curvature="0" />
+    <path
+       id="a3ix1Jzs9i"
+       d="m 384.32,187.95 -3.17,1.59 v -3.17 -3.17 l 3.17,1.59 3.16,1.58 z"
+       inkscape:connector-curvature="0" />
+    <path
+       id="a1FMoMwInn"
+       d="m 268.57,242.37 c 0,7.76 -6.04,14.07 -13.49,14.07 -7.44,0 -13.48,-6.31 -13.48,-14.07 0,-7.77 6.04,-14.07 13.48,-14.07 7.45,0 13.49,6.3 13.49,14.07 z"
+       inkscape:connector-curvature="0" />
+    <text
+       xml:space="preserve"
+       transform="translate(132.60241,123.24917)"
+       font-style="normal"
+       font-weight="normal"
+       font-size="20"
+       y="106.62"
+       x="117.51"
+       id="e31Vo1qhYL"
+       style="font-style:normal;font-weight:normal;font-size:20px;font-family:Helvetica">    <tspan
+   id="svg_11"
+   dy="0em"
+   x="117.51"
+   style="text-anchor:start">3</tspan>  </text>
+    <path
+       id="g8HuKd1k3S"
+       d=""
+       inkscape:connector-curvature="0" />
+    <path
+       id="cY9CH2YOc"
+       d="m 384.32,243.95 -3.17,1.59 v -3.17 -3.17 l 3.17,1.59 3.16,1.58 z"
+       inkscape:connector-curvature="0" />
+    <path
+       id="e5ITzcsEqn"
+       d="M 382.35,186.37 H 81.9"
+       inkscape:connector-curvature="0" />
+    <path
+       id="ccIZG8tUO"
+       d="M 381.15,242.37 H 268.57"
+       inkscape:connector-curvature="0" />
+    <path
+       id="afTDbbuXC"
+       d="M 9.04,242.37 H 241.6"
+       inkscape:connector-curvature="0" />
+    <path
+       id="a4hznWj3Zg"
+       d="m 39.7,186.19 c 0,1.75 -1.41,3.17 -3.16,3.17 -1.75,0 -3.17,-1.42 -3.17,-3.17 0,-1.75 1.42,-3.17 3.17,-3.17 1.75,0 3.16,1.42 3.16,3.17 z"
+       inkscape:connector-curvature="0" />
+    <path
+       id="b1ViIzinU"
+       d="m 36.54,202.36 v -13"
+       inkscape:connector-curvature="0" />
+    <text
+       xml:space="preserve"
+       transform="translate(-47.612532,33.107917)"
+       font-style="normal"
+       font-weight="normal"
+       font-size="12"
+       y="169.25"
+       x="55.650002"
+       id="bSvVhPgCK"
+       style="font-style:normal;font-weight:normal;font-size:12px;font-family:Helvetica">    <tspan
+   id="svg_12"
+   dy="0em"
+   x="55.650002"
+   style="text-anchor:start">MoveNext()</tspan>  </text>
+    <path
+       id="a4OGtxQd5G"
+       d="m 221.37,242.19 c 0,1.75 -1.42,3.17 -3.17,3.17 -1.74,0 -3.16,-1.42 -3.16,-3.17 0,-1.75 1.42,-3.17 3.16,-3.17 1.75,0 3.17,1.42 3.17,3.17 z"
+       inkscape:connector-curvature="0" />
+    <path
+       id="e1xGMMmZBN"
+       d="m 218.2,258.36 v -13"
+       inkscape:connector-curvature="0" />
+    <text
+       xml:space="preserve"
+       transform="translate(134.05413,89.107917)"
+       font-style="normal"
+       font-weight="normal"
+       font-size="12"
+       y="169.25"
+       x="55.650002"
+       id="abOWdp712"
+       style="font-style:normal;font-weight:normal;font-size:12px;font-family:Helvetica">    <tspan
+   id="svg_13"
+   dy="0em"
+   x="55.650002"
+   style="text-anchor:start">MoveNext()</tspan>  </text>
+  </defs>
+  <g
+     stroke="null"
+     id="svg_16"
+     transform="translate(-2.962963,11.407407)">
+    <use
+       stroke="null"
+       x="8.5497837"
+       y="1.087949"
+       transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+       id="svg_17"
+       xlink:href="#aPD2IbO6d"
+       style="fill:#ecdf29;fill-opacity:0"
+       width="100%"
+       height="100%" />
+    <g
+       stroke="null"
+       id="svg_18">
+      <use
+         x="8.5497837"
+         y="1.087949"
+         transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+         id="svg_19"
+         xlink:href="#aPD2IbO6d"
+         style="fill-opacity:0;stroke:#696969;stroke-width:2"
+         width="100%"
+         height="100%" />
+    </g>
+  </g>
+  <g
+     stroke="null"
+     id="svg_20"
+     transform="translate(-2.962963,11.407407)">
+    <use
+       stroke="null"
+       x="8.5497837"
+       y="1.087949"
+       transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+       id="svg_21"
+       xlink:href="#i1w3XGxBBu"
+       style="fill:#ffffff;fill-opacity:0"
+       width="100%"
+       height="100%" />
+    <g
+       stroke="null"
+       id="svg_22">
+      <use
+         x="8.5497837"
+         y="1.087949"
+         transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+         id="svg_23"
+         xlink:href="#i1w3XGxBBu"
+         style="fill-opacity:0;stroke:#696969;stroke-width:2"
+         width="100%"
+         height="100%" />
+    </g>
+  </g>
+  <g
+     stroke="null"
+     id="svg_25"
+     transform="translate(-2.962963,11.407407)">
+    <use
+       stroke="null"
+       x="8.5497837"
+       y="1.087949"
+       transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+       id="svg_26"
+       xlink:href="#a3513Yj52"
+       style="fill:#ecdf29;fill-opacity:0"
+       width="100%"
+       height="100%" />
+    <g
+       stroke="null"
+       id="svg_27">
+      <use
+         x="8.5497837"
+         y="1.087949"
+         transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+         id="svg_28"
+         xlink:href="#a3513Yj52"
+         style="fill-opacity:0;stroke:#696969;stroke-width:2"
+         width="100%"
+         height="100%" />
+    </g>
+  </g>
+  <g
+     stroke="null"
+     id="svg_29"
+     transform="translate(-2.962963,11.407407)">
+    <use
+       stroke="null"
+       x="8.5497837"
+       y="1.087949"
+       transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+       id="svg_30"
+       xlink:href="#g311Lhspx"
+       style="fill:#ffffff;fill-opacity:0"
+       width="100%"
+       height="100%" />
+    <g
+       stroke="null"
+       id="svg_31">
+      <use
+         x="8.5497837"
+         y="1.087949"
+         transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+         id="svg_32"
+         xlink:href="#g311Lhspx"
+         style="fill-opacity:0;stroke:#696969;stroke-width:2"
+         width="100%"
+         height="100%" />
+    </g>
+  </g>
+  <g
+     stroke="null"
+     id="svg_34"
+     transform="translate(-2.962963,11.407407)">
+    <use
+       stroke="null"
+       x="8.5497837"
+       y="1.087949"
+       transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+       id="svg_35"
+       xlink:href="#bEihznmyO"
+       style="fill:#ffffff;fill-opacity:0"
+       width="100%"
+       height="100%" />
+    <g
+       stroke="null"
+       id="svg_36">
+      <use
+         x="8.5497837"
+         y="1.087949"
+         transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+         id="svg_37"
+         xlink:href="#bEihznmyO"
+         style="fill-opacity:0;stroke:#696969;stroke-width:2"
+         width="100%"
+         height="100%" />
+    </g>
+  </g>
+  <g
+     stroke="null"
+     id="svg_39"
+     transform="translate(-2.962963,-42.592593)">
+    <g
+       stroke="null"
+       id="svg_40">
+      <use
+         x="8.5497837"
+         y="1.087949"
+         transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+         id="svg_41"
+         xlink:href="#gdZO2F0kM"
+         style="fill-opacity:0;stroke:#696969;stroke-width:2"
+         width="100%"
+         height="100%" />
+    </g>
+  </g>
+  <g
+     stroke="null"
+     id="svg_42"
+     transform="translate(-2.962963,11.407407)">
+    <g
+       stroke="null"
+       id="svg_43">
+      <use
+         x="8.5497837"
+         y="1.087949"
+         transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+         id="svg_44"
+         xlink:href="#cxjtakhoL"
+         style="fill-opacity:0;stroke:#696969;stroke-width:2"
+         width="100%"
+         height="100%" />
+    </g>
+  </g>
+  <g
+     stroke="null"
+     id="svg_45"
+     transform="translate(-2.962963,11.407407)">
+    <use
+       stroke="null"
+       x="8.5497837"
+       y="1.087949"
+       transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+       id="svg_46"
+       xlink:href="#k1ucR39Gk2"
+       style="fill:#ecdf29;fill-opacity:0"
+       width="100%"
+       height="100%" />
+    <g
+       stroke="null"
+       id="svg_47">
+      <use
+         x="8.5497837"
+         y="1.087949"
+         transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+         id="svg_48"
+         xlink:href="#k1ucR39Gk2"
+         style="fill-opacity:0;stroke:#696969;stroke-width:2"
+         width="100%"
+         height="100%" />
+    </g>
+  </g>
+  <g
+     stroke="null"
+     id="svg_49"
+     transform="translate(-2.962963,11.407407)">
+    <use
+       stroke="null"
+       x="8.5497837"
+       y="1.087949"
+       transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+       id="svg_50"
+       xlink:href="#gJ24rWZwO"
+       style="fill:#ffffff;fill-opacity:0"
+       width="100%"
+       height="100%" />
+    <g
+       stroke="null"
+       id="svg_51">
+      <use
+         x="8.5497837"
+         y="1.087949"
+         transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+         id="svg_52"
+         xlink:href="#gJ24rWZwO"
+         style="fill-opacity:0;stroke:#696969;stroke-width:2"
+         width="100%"
+         height="100%" />
+    </g>
+  </g>
+  <g
+     stroke="null"
+     id="svg_54"
+     transform="translate(-2.962963,11.407407)">
+    <g
+       stroke="null"
+       id="svg_55">
+      <use
+         x="8.5497837"
+         y="1.087949"
+         transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+         id="svg_56"
+         xlink:href="#e4mPgnvRFr"
+         style="fill-opacity:0;stroke:#696969;stroke-width:2"
+         width="100%"
+         height="100%" />
+    </g>
+  </g>
+  <g
+     stroke="null"
+     id="svg_57"
+     transform="translate(-2.962963,11.407407)">
+    <use
+       stroke="null"
+       x="8.5497837"
+       y="1.087949"
+       transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+       id="svg_58"
+       xlink:href="#a37ICVDYh6"
+       style="fill:#696969"
+       width="100%"
+       height="100%" />
+    <g
+       stroke="null"
+       id="svg_59">
+      <use
+         x="8.5497837"
+         y="1.087949"
+         transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+         id="svg_60"
+         xlink:href="#a37ICVDYh6"
+         style="fill-opacity:0;stroke:#696969;stroke-width:2"
+         width="100%"
+         height="100%" />
+    </g>
+  </g>
+  <g
+     stroke="null"
+     id="a8FDLjpo"
+     transform="translate(-2.962963,-32.592593)" />
+  <g
+     stroke="null"
+     id="svg_67"
+     transform="translate(-2.962963,-42.592593)">
+    <g
+       stroke="null"
+       id="svg_68">
+      <use
+         x="8.5497837"
+         y="1.087949"
+         transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+         id="svg_69"
+         xlink:href="#c7hjEDeUxw"
+         style="fill-opacity:0;stroke:#696969;stroke-width:2"
+         width="100%"
+         height="100%" />
+    </g>
+  </g>
+  <g
+     stroke="null"
+     id="svg_109"
+     transform="translate(-2.962963,-42.592593)">
+    <g
+       stroke="null"
+       id="svg_110">
+      <use
+         x="8.5497837"
+         y="1.087949"
+         transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+         id="svg_111"
+         xlink:href="#by5jg6i1w"
+         style="fill-opacity:0;stroke:#696969;stroke-width:2"
+         width="100%"
+         height="100%" />
+    </g>
+  </g>
+  <g
+     stroke="null"
+     id="svg_121"
+     transform="translate(-2.962963,-42.592593)">
+    <g
+       stroke="null"
+       id="svg_122">
+      <use
+         x="8.5497837"
+         y="1.087949"
+         transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+         id="svg_123"
+         xlink:href="#g8HuKd1k3S"
+         style="fill-opacity:0;stroke:#696969;stroke-width:2"
+         width="100%"
+         height="100%" />
+    </g>
+  </g>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:21.33333397px;line-height:1.25;font-family:Consolas;-inkscape-font-specification:'Consolas, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#696969;fill-opacity:1;stroke:none"
+     x="68.629631"
+     y="88"
+     id="text13787"><tspan
+       sodipodi:role="line"
+       id="tspan13785"
+       x="68.629631"
+       y="88">.AccumulateSelectMany(rules)</tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:21.33333397px;line-height:1.25;font-family:Consolas;-inkscape-font-specification:Consolas;letter-spacing:0px;word-spacing:0px;fill:#696969;fill-opacity:1;stroke:none"
+     x="66.481483"
+     y="41.259262"
+     id="text13791-7"><tspan
+       sodipodi:role="line"
+       id="tspan13789-7"
+       x="66.481483"
+       y="41.259262">1</tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:21.33333397px;line-height:1.25;font-family:Consolas;-inkscape-font-specification:Consolas;letter-spacing:0px;word-spacing:0px;fill:#696969;fill-opacity:1;stroke:none"
+     x="152"
+     y="41"
+     id="text13795-8"><tspan
+       sodipodi:role="line"
+       id="tspan13793-6"
+       x="152"
+       y="41">2</tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:21.33333397px;line-height:1.25;font-family:Consolas;-inkscape-font-specification:Consolas;letter-spacing:0px;word-spacing:0px;fill:#696969;fill-opacity:1;stroke:none"
+     x="286.25925"
+     y="40.888885"
+     id="text13799-1"><tspan
+       sodipodi:role="line"
+       id="tspan13797-9"
+       x="286.25925"
+       y="40.888885">3</tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:21.33333397px;line-height:1.25;font-family:Consolas;-inkscape-font-specification:Consolas;letter-spacing:0px;word-spacing:0px;fill:#696969;fill-opacity:1;stroke:none"
+     x="371"
+     y="41"
+     id="text13803-2"><tspan
+       sodipodi:role="line"
+       id="tspan13801-9"
+       x="371"
+       y="41">4</tspan></text>
+  <rect
+     style="opacity:1;fill:#696969;fill-opacity:0.15686275;stroke:#696969;stroke-width:1.80590022;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     id="rect5337-2"
+     width="52.777771"
+     height="31"
+     x="57"
+     y="155"
+     ry="4.4285712" />
+  <g
+     stroke="null"
+     id="svg_20-2-9"
+     transform="matrix(0.58836525,0,0,0.58836525,27.567712,157.05063)">
+    <use
+       stroke="null"
+       x="8.5497837"
+       y="1.087949"
+       transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+       id="svg_21-2-1"
+       xlink:href="#i1w3XGxBBu"
+       style="fill:#ffffff;fill-opacity:0"
+       width="100%"
+       height="100%" />
+    <g
+       stroke="null"
+       id="svg_22-2-6">
+      <use
+         x="8.5497837"
+         y="1.087949"
+         transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+         id="svg_23-7-1"
+         xlink:href="#i1w3XGxBBu"
+         style="fill-opacity:0;stroke:#696969;stroke-width:2"
+         width="100%"
+         height="100%" />
+    </g>
+  </g>
+  <g
+     stroke="null"
+     id="svg_20-2-6-3"
+     transform="matrix(0.58836525,0,0,0.58836525,51.567712,157.05063)">
+    <use
+       stroke="null"
+       x="8.5497837"
+       y="1.087949"
+       transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+       id="svg_21-2-3-3"
+       xlink:href="#i1w3XGxBBu"
+       style="fill:#ffffff;fill-opacity:0"
+       width="100%"
+       height="100%" />
+    <g
+       stroke="null"
+       id="svg_22-2-8-2">
+      <use
+         x="8.5497837"
+         y="1.087949"
+         transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+         id="svg_23-7-9-2"
+         xlink:href="#i1w3XGxBBu"
+         style="fill-opacity:0;stroke:#696969;stroke-width:2"
+         width="100%"
+         height="100%" />
+    </g>
+  </g>
+  <rect
+     style="opacity:1;fill:#696969;fill-opacity:0.15686275;stroke:#696969;stroke-width:1.80590022;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     id="rect5337-2-7"
+     width="52.777771"
+     height="31"
+     x="56.685188"
+     y="115"
+     ry="4.4285712" />
+  <g
+     stroke="null"
+     id="svg_20-2-9-2"
+     transform="matrix(0.58836525,0,0,0.58836525,27.2529,117.05063)">
+    <use
+       stroke="null"
+       x="8.5497837"
+       y="1.087949"
+       transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+       id="svg_21-2-1-7"
+       xlink:href="#i1w3XGxBBu"
+       style="fill:#ffffff;fill-opacity:0"
+       width="100%"
+       height="100%" />
+    <g
+       stroke="null"
+       id="svg_22-2-6-8">
+      <use
+         x="8.5497837"
+         y="1.087949"
+         transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+         id="svg_23-7-1-8"
+         xlink:href="#i1w3XGxBBu"
+         style="fill-opacity:0;stroke:#696969;stroke-width:2"
+         width="100%"
+         height="100%" />
+    </g>
+  </g>
+  <g
+     stroke="null"
+     id="svg_20-2-6-3-7"
+     transform="matrix(0.58836525,0,0,0.58836525,51.252901,117.05063)">
+    <use
+       stroke="null"
+       x="8.5497837"
+       y="1.087949"
+       transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+       id="svg_21-2-3-3-1"
+       xlink:href="#i1w3XGxBBu"
+       style="fill:#ffffff;fill-opacity:0"
+       width="100%"
+       height="100%" />
+    <g
+       stroke="null"
+       id="svg_22-2-8-2-7">
+      <use
+         x="8.5497837"
+         y="1.087949"
+         transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+         id="svg_23-7-9-2-6"
+         xlink:href="#i1w3XGxBBu"
+         style="fill-opacity:0;stroke:#696969;stroke-width:2"
+         width="100%"
+         height="100%" />
+    </g>
+  </g>
+  <rect
+     style="opacity:1;fill:#696969;fill-opacity:0.15686275;stroke:#696969;stroke-width:1.80590022;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     id="rect5337-2-8"
+     width="52.777771"
+     height="31"
+     x="144.65741"
+     y="154.68518"
+     ry="4.4285712" />
+  <g
+     stroke="null"
+     id="svg_20-2-9-9"
+     transform="matrix(0.58836525,0,0,0.58836525,115.22512,156.73581)">
+    <use
+       stroke="null"
+       x="8.5497837"
+       y="1.087949"
+       transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+       id="svg_21-2-1-1"
+       xlink:href="#i1w3XGxBBu"
+       style="fill:#ffffff;fill-opacity:0"
+       width="100%"
+       height="100%" />
+    <g
+       stroke="null"
+       id="svg_22-2-6-2">
+      <use
+         x="8.5497837"
+         y="1.087949"
+         transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+         id="svg_23-7-1-3"
+         xlink:href="#i1w3XGxBBu"
+         style="fill-opacity:0;stroke:#696969;stroke-width:2"
+         width="100%"
+         height="100%" />
+    </g>
+  </g>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.55179214px;line-height:1.25;font-family:Consolas;-inkscape-font-specification:Consolas;letter-spacing:0px;word-spacing:0px;fill:#696969;fill-opacity:1;stroke:none;stroke-width:0.58836526"
+     x="156.08382"
+     y="174.29961"
+     id="text13791-7-6-7-9"><tspan
+       sodipodi:role="line"
+       id="tspan13789-7-0-7-26"
+       x="156.08382"
+       y="174.29961"
+       style="stroke-width:0.58836526">2</tspan></text>
+  <g
+     stroke="null"
+     id="svg_20-2-6-3-5"
+     transform="matrix(0.58836525,0,0,0.58836525,139.22512,156.73581)">
+    <use
+       stroke="null"
+       x="8.5497837"
+       y="1.087949"
+       transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+       id="svg_21-2-3-3-14"
+       xlink:href="#i1w3XGxBBu"
+       style="fill:#ffffff;fill-opacity:0"
+       width="100%"
+       height="100%" />
+    <g
+       stroke="null"
+       id="svg_22-2-8-2-9">
+      <use
+         x="8.5497837"
+         y="1.087949"
+         transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+         id="svg_23-7-9-2-0"
+         xlink:href="#i1w3XGxBBu"
+         style="fill-opacity:0;stroke:#696969;stroke-width:2"
+         width="100%"
+         height="100%" />
+    </g>
+  </g>
+  <rect
+     style="opacity:1;fill:#696969;fill-opacity:0.15686275;stroke:#696969;stroke-width:1.80590022;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     id="rect5337-2-7-5"
+     width="52.777771"
+     height="31"
+     x="144.34259"
+     y="114.68518"
+     ry="4.4285712" />
+  <g
+     stroke="null"
+     id="svg_20-2-9-2-1"
+     transform="matrix(0.58836525,0,0,0.58836525,114.91031,116.73582)">
+    <use
+       stroke="null"
+       x="8.5497837"
+       y="1.087949"
+       transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+       id="svg_21-2-1-7-4"
+       xlink:href="#i1w3XGxBBu"
+       style="fill:#ffffff;fill-opacity:0"
+       width="100%"
+       height="100%" />
+    <g
+       stroke="null"
+       id="svg_22-2-6-8-1">
+      <use
+         x="8.5497837"
+         y="1.087949"
+         transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+         id="svg_23-7-1-8-5"
+         xlink:href="#i1w3XGxBBu"
+         style="fill-opacity:0;stroke:#696969;stroke-width:2"
+         width="100%"
+         height="100%" />
+    </g>
+  </g>
+  <g
+     stroke="null"
+     id="svg_20-2-6-3-7-7"
+     transform="matrix(0.58836525,0,0,0.58836525,138.91031,116.73582)">
+    <use
+       stroke="null"
+       x="8.5497837"
+       y="1.087949"
+       transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+       id="svg_21-2-3-3-1-3"
+       xlink:href="#i1w3XGxBBu"
+       style="fill:#ffffff;fill-opacity:0"
+       width="100%"
+       height="100%" />
+    <g
+       stroke="null"
+       id="svg_22-2-8-2-7-0">
+      <use
+         x="8.5497837"
+         y="1.087949"
+         transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+         id="svg_23-7-9-2-6-0"
+         xlink:href="#i1w3XGxBBu"
+         style="fill-opacity:0;stroke:#696969;stroke-width:2"
+         width="100%"
+         height="100%" />
+    </g>
+  </g>
+  <rect
+     style="opacity:1;fill:#696969;fill-opacity:0.15686275;stroke:#696969;stroke-width:1.80590022;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     id="rect5337-2-3"
+     width="52.777771"
+     height="31"
+     x="274.65741"
+     y="154.68518"
+     ry="4.4285712" />
+  <g
+     stroke="null"
+     id="svg_20-2-9-4"
+     transform="matrix(0.58836525,0,0,0.58836525,245.22512,156.73581)">
+    <use
+       stroke="null"
+       x="8.5497837"
+       y="1.087949"
+       transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+       id="svg_21-2-1-76"
+       xlink:href="#i1w3XGxBBu"
+       style="fill:#ffffff;fill-opacity:0"
+       width="100%"
+       height="100%" />
+    <g
+       stroke="null"
+       id="svg_22-2-6-3">
+      <use
+         x="8.5497837"
+         y="1.087949"
+         transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+         id="svg_23-7-1-2"
+         xlink:href="#i1w3XGxBBu"
+         style="fill-opacity:0;stroke:#696969;stroke-width:2"
+         width="100%"
+         height="100%" />
+    </g>
+  </g>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.55179214px;line-height:1.25;font-family:Consolas;-inkscape-font-specification:Consolas;letter-spacing:0px;word-spacing:0px;fill:#696969;fill-opacity:1;stroke:none;stroke-width:0.58836526"
+     x="286.0838"
+     y="174.29961"
+     id="text13791-7-6-7-95"><tspan
+       sodipodi:role="line"
+       id="tspan13789-7-0-7-3"
+       x="286.0838"
+       y="174.29961"
+       style="stroke-width:0.58836526">2</tspan></text>
+  <g
+     stroke="null"
+     id="svg_20-2-6-3-6"
+     transform="matrix(0.58836525,0,0,0.58836525,269.22512,156.73581)">
+    <use
+       stroke="null"
+       x="8.5497837"
+       y="1.087949"
+       transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+       id="svg_21-2-3-3-2"
+       xlink:href="#i1w3XGxBBu"
+       style="fill:#ffffff;fill-opacity:0"
+       width="100%"
+       height="100%" />
+    <g
+       stroke="null"
+       id="svg_22-2-8-2-6">
+      <use
+         x="8.5497837"
+         y="1.087949"
+         transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+         id="svg_23-7-9-2-2"
+         xlink:href="#i1w3XGxBBu"
+         style="fill-opacity:0;stroke:#696969;stroke-width:2"
+         width="100%"
+         height="100%" />
+    </g>
+  </g>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.55179214px;line-height:1.25;font-family:Consolas;-inkscape-font-specification:Consolas;letter-spacing:0px;word-spacing:0px;fill:#696969;fill-opacity:1;stroke:none;stroke-width:0.58836526"
+     x="310.0838"
+     y="174.29961"
+     id="text13791-7-6-8-0-1"><tspan
+       sodipodi:role="line"
+       id="tspan13789-7-0-1-2-6"
+       x="310.0838"
+       y="174.29961"
+       style="stroke-width:0.58836526">3</tspan></text>
+  <rect
+     style="opacity:1;fill:#696969;fill-opacity:0.15686275;stroke:#696969;stroke-width:1.80590022;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     id="rect5337-2-7-9"
+     width="52.777771"
+     height="31"
+     x="274.34259"
+     y="114.68518"
+     ry="4.4285712" />
+  <g
+     stroke="null"
+     id="svg_20-2-9-2-5"
+     transform="matrix(0.58836525,0,0,0.58836525,244.91031,116.73582)">
+    <use
+       stroke="null"
+       x="8.5497837"
+       y="1.087949"
+       transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+       id="svg_21-2-1-7-8"
+       xlink:href="#i1w3XGxBBu"
+       style="fill:#ffffff;fill-opacity:0"
+       width="100%"
+       height="100%" />
+    <g
+       stroke="null"
+       id="svg_22-2-6-8-3">
+      <use
+         x="8.5497837"
+         y="1.087949"
+         transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+         id="svg_23-7-1-8-4"
+         xlink:href="#i1w3XGxBBu"
+         style="fill-opacity:0;stroke:#696969;stroke-width:2"
+         width="100%"
+         height="100%" />
+    </g>
+  </g>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.55179214px;line-height:1.25;font-family:Consolas;-inkscape-font-specification:Consolas;letter-spacing:0px;word-spacing:0px;fill:#696969;fill-opacity:1;stroke:none;stroke-width:0.58836526"
+     x="285.76901"
+     y="134.29961"
+     id="text13791-7-6-7-6-1"><tspan
+       sodipodi:role="line"
+       id="tspan13789-7-0-7-2-6"
+       x="285.76901"
+       y="134.29961"
+       style="stroke-width:0.58836526">3</tspan></text>
+  <g
+     stroke="null"
+     id="svg_20-2-6-3-7-5"
+     transform="matrix(0.58836525,0,0,0.58836525,268.91031,116.73582)">
+    <use
+       stroke="null"
+       x="8.5497837"
+       y="1.087949"
+       transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+       id="svg_21-2-3-3-1-8"
+       xlink:href="#i1w3XGxBBu"
+       style="fill:#ffffff;fill-opacity:0"
+       width="100%"
+       height="100%" />
+    <g
+       stroke="null"
+       id="svg_22-2-8-2-7-4">
+      <use
+         x="8.5497837"
+         y="1.087949"
+         transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+         id="svg_23-7-9-2-6-8"
+         xlink:href="#i1w3XGxBBu"
+         style="fill-opacity:0;stroke:#696969;stroke-width:2"
+         width="100%"
+         height="100%" />
+    </g>
+  </g>
+  <rect
+     style="opacity:1;fill:#696969;fill-opacity:0.15686275;stroke:#696969;stroke-width:1.80590022;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     id="rect5337-2-7-9-2"
+     width="52.777771"
+     height="31"
+     x="359.34259"
+     y="114.68518"
+     ry="4.4285712" />
+  <g
+     stroke="null"
+     id="svg_20-2-9-2-5-7"
+     transform="matrix(0.58836525,0,0,0.58836525,329.91031,116.73582)">
+    <use
+       stroke="null"
+       x="8.5497837"
+       y="1.087949"
+       transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+       id="svg_21-2-1-7-8-6"
+       xlink:href="#i1w3XGxBBu"
+       style="fill:#ffffff;fill-opacity:0"
+       width="100%"
+       height="100%" />
+    <g
+       stroke="null"
+       id="svg_22-2-6-8-3-7">
+      <use
+         x="8.5497837"
+         y="1.087949"
+         transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+         id="svg_23-7-1-8-4-7"
+         xlink:href="#i1w3XGxBBu"
+         style="fill-opacity:0;stroke:#696969;stroke-width:2"
+         width="100%"
+         height="100%" />
+    </g>
+  </g>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.55179214px;line-height:1.25;font-family:Consolas;-inkscape-font-specification:Consolas;letter-spacing:0px;word-spacing:0px;fill:#696969;fill-opacity:1;stroke:none;stroke-width:0.58836526"
+     x="370.76901"
+     y="134.29961"
+     id="text13791-7-6-7-6-1-8"><tspan
+       sodipodi:role="line"
+       id="tspan13789-7-0-7-2-6-5"
+       x="370.76901"
+       y="134.29961"
+       style="stroke-width:0.58836526">3</tspan></text>
+  <g
+     stroke="null"
+     id="svg_20-2-6-3-7-5-5"
+     transform="matrix(0.58836525,0,0,0.58836525,353.91031,116.73582)">
+    <use
+       stroke="null"
+       x="8.5497837"
+       y="1.087949"
+       transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+       id="svg_21-2-3-3-1-8-4"
+       xlink:href="#i1w3XGxBBu"
+       style="fill:#ffffff;fill-opacity:0"
+       width="100%"
+       height="100%" />
+    <g
+       stroke="null"
+       id="svg_22-2-8-2-7-4-0">
+      <use
+         x="8.5497837"
+         y="1.087949"
+         transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+         id="svg_23-7-9-2-6-8-7"
+         xlink:href="#i1w3XGxBBu"
+         style="fill-opacity:0;stroke:#696969;stroke-width:2"
+         width="100%"
+         height="100%" />
+    </g>
+  </g>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.55179214px;line-height:1.25;font-family:Consolas;-inkscape-font-specification:Consolas;letter-spacing:0px;word-spacing:0px;fill:#696969;fill-opacity:1;stroke:none;stroke-width:0.58836526"
+     x="394.76901"
+     y="134.29961"
+     id="text13791-7-6-8-0-6-3-1"><tspan
+       sodipodi:role="line"
+       id="tspan13789-7-0-1-2-8-3-6"
+       x="394.76901"
+       y="134.29961"
+       style="stroke-width:0.58836526">4</tspan></text>
+  <g
+     stroke="null"
+     id="svg_16-4"
+     transform="matrix(5.0700446,0,0,1,-24.203281,207.4074)">
+    <use
+       stroke="null"
+       x="8.5497837"
+       y="1.087949"
+       transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+       id="svg_17-2"
+       xlink:href="#aPD2IbO6d"
+       style="fill:#ecdf29;fill-opacity:0"
+       width="100%"
+       height="100%" />
+    <g
+       stroke="null"
+       id="svg_18-0">
+      <use
+         x="8.5497837"
+         y="1.087949"
+         transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+         id="svg_19-4"
+         xlink:href="#aPD2IbO6d"
+         style="fill-opacity:0;stroke:#696969;stroke-width:2"
+         width="100%"
+         height="100%" />
+    </g>
+  </g>
+  <g
+     stroke="null"
+     id="svg_29-1"
+     transform="translate(169.03704,207.4074)">
+    <use
+       stroke="null"
+       x="8.5497837"
+       y="1.087949"
+       transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+       id="svg_30-5"
+       xlink:href="#g311Lhspx"
+       style="fill:#ffffff;fill-opacity:0"
+       width="100%"
+       height="100%" />
+    <g
+       stroke="null"
+       id="svg_31-8">
+      <use
+         x="8.5497837"
+         y="1.087949"
+         transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+         id="svg_32-7"
+         xlink:href="#g311Lhspx"
+         style="fill-opacity:0;stroke:#696969;stroke-width:2"
+         width="100%"
+         height="100%" />
+    </g>
+  </g>
+  <g
+     stroke="null"
+     id="svg_34-6"
+     transform="translate(-2.96296,207.4074)">
+    <use
+       stroke="null"
+       x="8.5497837"
+       y="1.087949"
+       transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+       id="svg_35-8"
+       xlink:href="#bEihznmyO"
+       style="fill:#ffffff;fill-opacity:0"
+       width="100%"
+       height="100%" />
+    <g
+       stroke="null"
+       id="svg_36-4">
+      <use
+         x="8.5497837"
+         y="1.087949"
+         transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+         id="svg_37-0"
+         xlink:href="#bEihznmyO"
+         style="fill-opacity:0;stroke:#696969;stroke-width:2"
+         width="100%"
+         height="100%" />
+    </g>
+  </g>
+  <g
+     stroke="null"
+     id="svg_49-2"
+     transform="translate(-2.96296,207.4074)">
+    <use
+       stroke="null"
+       x="8.5497837"
+       y="1.087949"
+       transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+       id="svg_50-5"
+       xlink:href="#gJ24rWZwO"
+       style="fill:#ffffff;fill-opacity:0"
+       width="100%"
+       height="100%" />
+    <g
+       stroke="null"
+       id="svg_51-5">
+      <use
+         x="8.5497837"
+         y="1.087949"
+         transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+         id="svg_52-4"
+         xlink:href="#gJ24rWZwO"
+         style="fill-opacity:0;stroke:#696969;stroke-width:2"
+         width="100%"
+         height="100%" />
+    </g>
+  </g>
+  <g
+     stroke="null"
+     id="svg_54-5"
+     transform="matrix(0.14986693,0,0,1,373.11169,207.4074)">
+    <g
+       stroke="null"
+       id="svg_55-2">
+      <use
+         x="8.5497837"
+         y="1.087949"
+         transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+         id="svg_56-8"
+         xlink:href="#e4mPgnvRFr"
+         style="fill-opacity:0;stroke:#696969;stroke-width:2"
+         width="100%"
+         height="100%" />
+    </g>
+  </g>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:21.33333397px;line-height:1.25;font-family:Consolas;-inkscape-font-specification:Consolas;letter-spacing:0px;word-spacing:0px;fill:#696969;fill-opacity:1;stroke:none"
+     x="324"
+     y="237"
+     id="text13795-8-5"><tspan
+       sodipodi:role="line"
+       id="tspan13793-6-2"
+       x="324"
+       y="237">9</tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:21.33333397px;line-height:1.25;font-family:Consolas;-inkscape-font-specification:Consolas;letter-spacing:0px;word-spacing:0px;fill:#696969;fill-opacity:1;stroke:none"
+     x="286.25925"
+     y="236.88889"
+     id="text13799-1-1"><tspan
+       sodipodi:role="line"
+       id="tspan13797-9-3"
+       x="286.25925"
+       y="236.88889">7</tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:21.33333397px;line-height:1.25;font-family:Consolas;-inkscape-font-specification:Consolas;letter-spacing:0px;word-spacing:0px;fill:#696969;fill-opacity:1;stroke:none"
+     x="371"
+     y="237"
+     id="text13803-2-8"><tspan
+       sodipodi:role="line"
+       id="tspan13801-9-1"
+       x="371"
+       y="237">8</tspan></text>
+  <g
+     stroke="null"
+     id="svg_45-0"
+     transform="matrix(0.12140037,0,0,1,269.51742,207.40741)">
+    <use
+       stroke="null"
+       x="8.5497837"
+       y="1.087949"
+       transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+       id="svg_46-6"
+       xlink:href="#k1ucR39Gk2"
+       style="fill:#ecdf29;fill-opacity:0"
+       width="100%"
+       height="100%" />
+    <g
+       stroke="null"
+       id="svg_47-7">
+      <use
+         x="8.5497837"
+         y="1.087949"
+         transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+         id="svg_48-9"
+         xlink:href="#k1ucR39Gk2"
+         style="fill-opacity:0;stroke:#696969;stroke-width:2"
+         width="100%"
+         height="100%" />
+    </g>
+  </g>
+  <g
+     stroke="null"
+     id="svg_45-0-0"
+     transform="matrix(0.25797075,0,0,1,266.54746,207.47323)">
+    <use
+       stroke="null"
+       x="8.5497837"
+       y="1.087949"
+       transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+       id="svg_46-6-9"
+       xlink:href="#k1ucR39Gk2"
+       style="fill:#ecdf29;fill-opacity:0"
+       width="100%"
+       height="100%" />
+    <g
+       stroke="null"
+       id="svg_47-7-9">
+      <use
+         x="8.5497837"
+         y="1.087949"
+         transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+         id="svg_48-9-3"
+         xlink:href="#k1ucR39Gk2"
+         style="fill-opacity:0;stroke:#696969;stroke-width:2"
+         width="100%"
+         height="100%" />
+    </g>
+  </g>
+  <g
+     stroke="null"
+     id="svg_29-1-2"
+     transform="translate(255.48229,207.47322)">
+    <use
+       stroke="null"
+       x="8.5497837"
+       y="1.087949"
+       transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+       id="svg_30-5-5"
+       xlink:href="#g311Lhspx"
+       style="fill:#ffffff;fill-opacity:0"
+       width="100%"
+       height="100%" />
+    <g
+       stroke="null"
+       id="svg_31-8-8">
+      <use
+         x="8.5497837"
+         y="1.087949"
+         transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+         id="svg_32-7-2"
+         xlink:href="#g311Lhspx"
+         style="fill-opacity:0;stroke:#696969;stroke-width:2"
+         width="100%"
+         height="100%" />
+    </g>
+  </g>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:21.33333397px;line-height:1.25;font-family:Consolas;-inkscape-font-specification:Consolas;letter-spacing:0px;word-spacing:0px;fill:#696969;fill-opacity:1;stroke:none"
+     x="410.44525"
+     y="237.06583"
+     id="text13795-8-5-0"><tspan
+       sodipodi:role="line"
+       id="tspan13793-6-2-8"
+       x="410.44525"
+       y="237.06583">5</tspan></text>
+  <g
+     stroke="null"
+     id="svg_45-0-3"
+     transform="matrix(0.12140037,0,0,1,355.96267,207.47323)">
+    <use
+       stroke="null"
+       x="8.5497837"
+       y="1.087949"
+       transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+       id="svg_46-6-0"
+       xlink:href="#k1ucR39Gk2"
+       style="fill:#ecdf29;fill-opacity:0"
+       width="100%"
+       height="100%" />
+    <g
+       stroke="null"
+       id="svg_47-7-6">
+      <use
+         x="8.5497837"
+         y="1.087949"
+         transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
+         id="svg_48-9-2"
+         xlink:href="#k1ucR39Gk2"
+         style="fill-opacity:0;stroke:#696969;stroke-width:2"
+         width="100%"
+         height="100%" />
+    </g>
+  </g>
+  <flowRoot
+     xml:space="preserve"
+     id="flowRoot9691"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;line-height:1.25;font-family:Consolas;-inkscape-font-specification:Consolas;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none"
+     transform="translate(0,-50)"><flowRegion
+       id="flowRegion9693"><rect
+         id="rect9695"
+         width="465"
+         height="90"
+         x="-15"
+         y="220" /></flowRegion><flowPara
+       id="flowPara9697"></flowPara></flowRoot>  <rect
+     style="opacity:1;fill:#ffffff;fill-opacity:1;stroke:#696969;stroke-width:2.27675176;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     id="rect9679-2"
+     width="2.0714896"
+     height="8.5629892"
+     x="439.9285"
+     y="226"
+     ry="0" />
+</svg>
