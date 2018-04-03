@@ -25,8 +25,8 @@ The function uses deferred execution. The resulting sequence will not be generat
 
 ![AsBatched diagram](https://raw.github.com/wiki/vkamiansky/composite/diagrams/AsBatched.svg?sanitize=true)
 
-### IEnumerable&lt;TResult&gt; EnumerableExtensions.AccumulateSelectMany&lt;TSource&gt;(IEnumerable&lt;TSource&gt; source, AccumulateTransformRule&lt;'TSource, 'TResult&gt;[] rules)
-#### F#: accumulateCollect (rules: (('TIn -> bool)[] * ('TIn[] -> seq&lt;'TOut&gt;))[]) -> (source: seq&lt;'TIn&gt;) -> seq&lt;'TOut&gt;
+### IEnumerable&lt;TResult&gt; EnumerableExtensions.AccumulateSelectMany&lt;TSource&gt;(IEnumerable&lt;TSource&gt; source, AccumulateTransformRule&lt;TSource, TResult&gt;[] rules)
+#### F#: Seq.accumulateCollect (rules: (('TIn -> bool)[] * ('TIn[] -> seq&lt;'TOut&gt;))[]) -> (source: seq&lt;'TIn&gt;) -> seq&lt;'TOut&gt;
 
 Finds elements in the input sequence to accumulate them in arrays, applies the respective transform functions to populated arrays, and concatenates the results. The accumulation and transformation of objects found in the source sequence is performed according to the given rules.
 
@@ -55,3 +55,8 @@ var rules = new[] { new AccumulateTransformRule<int, int>(
                    };
 ```
 ![AccumulateSelectMany diagram](https://raw.github.com/wiki/vkamiansky/composite/diagrams/AccumulateSelectMany.svg?sanitize=true)
+
+### Composite&lt;T&gt; CompositeExtensions.Fork&lt;T&gt;(Composite&lt;T&gt; source, Func&lt;T, bool&gt; predicate, Func&lt;T, T[]&gt; mapping)
+#### F#: Comp.fork (predicate: 'T -> bool) -> (mapping: 'T -> seq&lt;T'&gt;) -> (source: 'T Composite) -> 'T Composite
+
+![Fork diagram](https://raw.github.com/wiki/vkamiansky/composite/diagrams/Fork.svg?sanitize=true)
