@@ -25,8 +25,8 @@ The function uses deferred execution. The resulting sequence will not be generat
 
 ![AsBatched diagram](https://raw.github.com/wiki/vkamiansky/composite/diagrams/AsBatched.svg?sanitize=true)
 
-### IEnumerable&lt;TResult&gt; EnumerableExtensions.AccumulateSelectMany&lt;TSource&gt;(IEnumerable&lt;TSource&gt; source, AccumulateTransformRule&lt;'TSource, 'TResult&gt;[] rules)
-#### F#: accumulateCollect (rules: (('TIn -> bool)[] * ('TIn[] -> seq&lt;'TOut&gt;))[]) -> (source: seq&lt;'TIn&gt;) -> seq&lt;'TOut&gt;
+### IEnumerable&lt;TResult&gt; EnumerableExtensions.AccumulateSelectMany&lt;TSource&gt;(IEnumerable&lt;TSource&gt; source, AccumulateTransformRule&lt;TSource, TResult&gt;[] rules)
+#### F#: Seq.accumulateCollect (rules: (('TIn -> bool)[] * ('TIn[] -> seq&lt;'TOut&gt;))[]) -> (source: seq&lt;'TIn&gt;) -> seq&lt;'TOut&gt;
 
 Finds elements in the input sequence to accumulate them in arrays, applies the respective transform functions to populated arrays, and concatenates the results. The accumulation and transformation of objects found in the source sequence is performed according to the given rules.
 
@@ -55,3 +55,39 @@ var rules = new[] { new AccumulateTransformRule<int, int>(
                    };
 ```
 ![AccumulateSelectMany diagram](https://raw.github.com/wiki/vkamiansky/composite/diagrams/AccumulateSelectMany.svg?sanitize=true)
+
+### Composite&lt;T&gt; CompositeExtensions.Fork&lt;T&gt;(Composite&lt;T&gt; source, Func&lt;T, bool&gt; predicate, Func&lt;T, T[]&gt; mapping)
+#### F#: Comp.fork (predicate: 'T -> bool) -> (mapping: 'T -> seq&lt;'T&gt;) -> (source: 'T Composite) -> 'T Composite
+
+Builds a new sequence composite based on the source in which the values containing objects for which the given predicate returns `true` are substituted for sequence composites wrapping the sequences produced from them through the use of the mapping function.
+
+The function uses deferred execution. The resulting sequence composite will not be generated until it is enumerated as shown in the diagram below.
+
+![Fork diagram](https://raw.github.com/wiki/vkamiansky/composite/diagrams/Fork.svg?sanitize=true)
+
+### Composite&lt;TOut&gt; CompositeExtensions.Select&lt;TIn,TOut&gt;(Composite&lt;TIn&gt; source, Func&lt;TIn, TOut&gt; mapping)
+#### F#: Comp.map (mapping: 'TIn -> 'TOut) -> (source: 'TIn Composite) -> 'TOut Composite
+
+Builds a new sequence composite based on the source in which the values contain objects substituted through the use of the given function.
+
+The function uses deferred execution. The resulting sequence composite will not be generated until it is enumerated as shown in the diagram below.
+
+![Select diagram](https://raw.github.com/wiki/vkamiansky/composite/diagrams/Select.svg?sanitize=true)
+
+### IEnumerable&lt;Composite&lt;T&gt;&gt; CompositeExtensions.ToComponents&lt;T&gt;(Composite&lt;T&gt; source)
+#### F#: Comp.components (source: 'T Composite) -> seq&lt;'T Composite&gt;
+
+Returns the sequence of components of the input sequence composite.
+
+The function uses deferred execution. The resulting sequence will not be generated until it is enumerated as shown in the diagram below.
+
+![ToComponents diagram](https://raw.github.com/wiki/vkamiansky/composite/diagrams/ToComponents.svg?sanitize=true)
+
+### IEnumerable&lt;T&gt; CompositeExtensions.AsEnumerable&lt;T&gt;(Composite&lt;T&gt; source)
+#### F#: Seq.ofComp (source: 'T Composite) -> seq&lt;'T&gt;
+
+Views the given sequence composite as a sequence.
+
+The function uses deferred execution. The resulting sequence will not be generated until it is enumerated as shown in the diagram below.
+
+![AsEnumerable diagram](https://raw.github.com/wiki/vkamiansky/composite/diagrams/AsEnumerable.svg?sanitize=true)
