@@ -73,3 +73,21 @@ Builds a new sequence composite based on the source in which the values contain 
 The function uses deferred execution. The resulting sequence composite will not be generated until it is enumerated as shown in the diagram below.
 
 ![Select diagram](https://raw.github.com/wiki/vkamiansky/composite/diagrams/Select.svg?sanitize=true)
+
+### IEnumerable&lt;Composite&lt;T&gt;&gt; CompositeExtensions.ToComponents&lt;T&gt;(Composite&lt;T&gt; source)
+#### F#: Comp.components (source: 'T Composite) -> seq&lt;'T Composite&gt;
+
+Returns the sequence of components of the input sequence composite.
+
+The function uses deferred execution. The resulting sequence will not be generated until it is enumerated as shown in the diagram below.
+
+![ToComponents diagram](https://raw.github.com/wiki/vkamiansky/composite/diagrams/ToComponents.svg?sanitize=true)
+
+### IEnumerable&lt;T&gt; CompositeExtensions.AsEnumerable&lt;T&gt;(Composite&lt;T&gt; source)
+#### F#: Seq.ofComp (source: 'T Composite) -> seq&lt;'T&gt;
+
+Views the given sequence composite as a sequence.
+
+The function uses deferred execution. The resulting sequence will not be generated until it is enumerated as shown in the diagram below.
+
+![AsEnumerable diagram](https://raw.github.com/wiki/vkamiansky/composite/diagrams/AsEnumerable.svg?sanitize=true)
