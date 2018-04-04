@@ -40,8 +40,8 @@
      inkscape:window-height="2035"
      id="namedview4159"
      showgrid="true"
-     inkscape:zoom="1.9091883"
-     inkscape:cx="310.35108"
+     inkscape:zoom="5.4"
+     inkscape:cx="113.67064"
      inkscape:cy="141.88688"
      inkscape:window-x="-13"
      inkscape:window-y="-13"
@@ -1230,34 +1230,6 @@
          height="100%" />
     </g>
   </g>
-  <g
-     stroke="null"
-     id="svg_16-6-8-3-8-3"
-     transform="matrix(0,-0.20770398,1,0,268.75406,42.13565)">
-    <use
-       stroke="null"
-       x="8.5497837"
-       y="1.087949"
-       transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
-       id="svg_17-2-8-1-4-2"
-       xlink:href="#aPD2IbO6d"
-       style="fill:#ecdf29;fill-opacity:0"
-       width="100%"
-       height="100%" />
-    <g
-       stroke="null"
-       id="svg_18-9-5-5-2-7">
-      <use
-         x="8.5497837"
-         y="1.087949"
-         transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
-         id="svg_19-7-2-2-3-3"
-         xlink:href="#aPD2IbO6d"
-         style="fill-opacity:0;stroke:#696969;stroke-width:2"
-         width="100%"
-         height="100%" />
-    </g>
-  </g>
   <flowRoot
      xml:space="preserve"
      id="flowRoot5987"
@@ -1269,7 +1241,7 @@
          height="50"
          x="250"
          y="320" /></flowRegion><flowPara
-       id="flowPara5993"></flowPara></flowRoot>  <g
+       id="flowPara5993" /></flowRoot>  <g
      stroke="null"
      id="svg_45-8-7"
      transform="matrix(0.21736109,0,0,1,238.94389,223.40741)">
@@ -1299,30 +1271,39 @@
   </g>
   <g
      stroke="null"
-     id="svg_57-8-7-3"
-     transform="rotate(-90,369.78248,100.21136)">
+     id="svg_16-6-8-3-8"
+     transform="matrix(0,-0.20770398,1,0,268.47323,41.994562)">
     <use
        stroke="null"
        x="8.5497837"
        y="1.087949"
        transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
-       id="svg_58-0-8-1"
-       xlink:href="#a37ICVDYh6"
-       style="fill:#696969"
+       id="svg_17-2-8-1-4"
+       xlink:href="#aPD2IbO6d"
+       style="fill:#ecdf29;fill-opacity:0"
        width="100%"
        height="100%" />
     <g
        stroke="null"
-       id="svg_59-8-7-1">
+       id="svg_18-9-5-5-2">
       <use
          x="8.5497837"
          y="1.087949"
          transform="matrix(1.1765704,0,0,1.1376352,-15.476924,-2.7844945)"
-         id="svg_60-2-3-3"
-         xlink:href="#a37ICVDYh6"
+         id="svg_19-7-2-2-3"
+         xlink:href="#aPD2IbO6d"
          style="fill-opacity:0;stroke:#696969;stroke-width:2"
          width="100%"
          height="100%" />
     </g>
   </g>
+  <rect
+     style="opacity:1;fill:#ffffff;fill-opacity:1;stroke:#696969;stroke-width:2.27675176;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+     id="rect9679-2-3"
+     width="2.0714896"
+     height="8.5629892"
+     x="-28.561317"
+     y="287.15619"
+     ry="0"
+     transform="rotate(-90)" />
 </svg>
