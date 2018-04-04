@@ -59,7 +59,7 @@ var rules = new[] { new AccumulateTransformRule<int, int>(
 ### Composite&lt;T&gt; CompositeExtensions.Fork&lt;T&gt;(Composite&lt;T&gt; source, Func&lt;T, bool&gt; predicate, Func&lt;T, T[]&gt; mapping)
 #### F#: Comp.fork (predicate: 'T -> bool) -> (mapping: 'T -> seq&lt;'T&gt;) -> (source: 'T Composite) -> 'T Composite
 
-Builds a new sequence composite based on the source in which the values containing objects for which the given predicate returns `true` are substituted for sequence composites with objects produced using the mapping function wrapped in value components.
+Builds a new sequence composite based on the source in which the values containing objects for which the given predicate returns `true` are substituted for sequence composites wrapping the sequences produced from them through the use of the mapping function.
 
 The function uses deferred execution. The resulting sequence composite will not be generated until it is enumerated as shown in the diagram below.
 
@@ -68,7 +68,7 @@ The function uses deferred execution. The resulting sequence composite will not 
 ### Composite&lt;TOut&gt; CompositeExtensions.Select&lt;TIn,TOut&gt;(Composite&lt;TIn&gt; source, Func&lt;TIn, TOut&gt; mapping)
 #### F#: Comp.map (mapping: 'TIn -> 'TOut) -> (source: 'TIn Composite) -> 'TOut Composite
 
-Builds a new sequence composite based on the source in which the values contain objects substituted through the use of the given mapping.
+Builds a new sequence composite based on the source in which the values contain objects substituted through the use of the given function.
 
 The function uses deferred execution. The resulting sequence composite will not be generated until it is enumerated as shown in the diagram below.
 
